@@ -1,0 +1,7 @@
+# ai.txt / RCL-1.0 reservation
+User-agent: *
+License: LicenseRef-RCL-1.0
+TDM: disallow
+AI-Training: disallow
+Contact: ajeb91wgm@mozmail.com
+Reservation-Date: 2026-12-23

@@ -1,0 +1,23 @@
+{
+  "spec_version": "1.0",
+  "license": "LicenseRef-RCL-1.0",
+  "license_url": "https://github.com/xian-Prototype/RCL/blob/main/LICENSE_en",
+  "perpetual": true,
+  "sunset": null,
+  "tdm": {
+    "text_and_data_mining": "reserved",
+    "legal_basis": "Directive (EU) 2019/790 Art. 4(3)",
+    "machine_readable_reservation": true
+  },
+  "ai_training": {
+    "allowed": false,
+    "permitted_via": "separate AI License",
+    "contact": "ajeb91wgm@mozmail.com"
+  },
+  "exemptions": {
+    "research": "permitted under License Section 5",
+    "users_running_the_software": "permitted under License Section 1",
+    "ephemeral_inference_processing": "permitted under License Section 0.8"
+  },
+  "reservation_date": "2026-12-23"
+}

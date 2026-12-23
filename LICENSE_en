@@ -1,0 +1,476 @@
+RECIPROCAL COMMONS LICENSE
+Version 1.0, December 2026
+SPDX-License-Identifier: LicenseRef-RCL-1.0
+Copyright (c) 2026 xian-Prototype
+
+PREAMBLE
+
+This License is a source-available license. It grants everyone the
+freedom to use, study, modify, and redistribute the Work, including for
+commercial purposes, subject to the copyleft conditions in Section 2.
+It prohibits AI Training by any person or entity without a separate AI
+License (Section 3), and prohibits AI Entities from interfering with
+the Work or with people's ability to use it (Section 4).
+
+It is not an open source license within the meaning of the Open Source
+Definition, because Sections 3 and 4 restrict particular uses and
+particular persons.
+
+§0 Definitions
+
+0.1  "The Work" means the software, source code, object code, scripts,
+     documentation, prose, research, benchmarks, datasets, model
+     weights, prompts, configurations and other files to which this
+     License is applied by the Licensor.
+
+0.2  "Corresponding Source" means all the source code needed to generate,
+     install, and (for an executable work) run the object code and to
+     modify the Work, including scripts to control those activities.
+     Corresponding Source does not include anything that is normally
+     supplied by the operating system or compiler. Where the Work
+     includes model weights, Corresponding Source includes the training
+     or fine-tuning code, data manifest, and hyperparameters used to
+     produce those weights, to the extent such materials exist.
+
+0.3  "Convey" / "Conveying" means propagation that enables other parties
+     to make or receive copies of the Work. Merely interacting with the
+     Work remotely through a computer network, with no transfer of a
+     copy, is not Conveying.
+
+0.4  "Modify" / "Modified Work" means to copy from or adapt all or part
+     of the Work in a fashion requiring copyright permission, other than
+     the making of an exact copy. "Derivative Work" means any work of
+     authorship derived from the Work, including a Modified Work.
+
+0.5  "Model" means a machine-learning system or model, including a
+     foundation, generative, or large language model, a multimodal
+     model, and any model or system derived from such a model by
+     fine-tuning, distillation, reinforcement learning, or any other
+     post-training.
+
+0.6  "AI Entity" means an entity that:
+     (a)  develops, trains, fine-tunes, distributes, or provides access
+          to a Model as a principal part of its business; or
+     (b)  provides a product or service a principal function of which is
+          to generate output using a Model,
+     together with its Affiliates and any officer, director, employee,
+     contractor or agent acting for or on behalf of any of them.
+     "AI Entity" does not include:
+     (i)   a person or entity that merely runs, hosts, or deploys a Model
+           obtained from a third party for its own use, unless it also
+           engages in conduct described in (a) or (b);
+     (ii)  a person or entity whose product or service incorporates AI
+           features incidental to a non-AI principal function; or
+     (iii) an individual acting in a personal capacity.
+
+0.7  "Affiliate" means an entity that controls, is controlled by, or is
+     under common control with a party, where "control" means ownership
+     of more than fifty percent (50%) of the voting interests of an
+     entity, or the power to direct its management and policies.
+
+0.8  "AI Training" means any use of the Work or any Derivative Work, in
+     whole or in part, directly or indirectly, to (a) pretrain, (b)
+     post-train, instruct, fine-tune, align, reinforce, distill from, or
+     otherwise train, (c) evaluate, benchmark, or red-team, or (d)
+     generate synthetic data from, any Model. AI Training includes
+     retaining the Work or any Derivative Work in a corpus, index,
+     embedding store, vector store, or dataset used to select, retrieve,
+     rank, or condition Model outputs.
+     AI Training does not include:
+     (i)   the use of the Work as software in the ordinary course,
+           including any incidental copy created by a package manager,
+           build system, container registry, dependency cache, or
+           compiler; or
+     (ii)  ephemeral inference-time processing of the Work by a Model at
+           the direction of a user, provided that the Work is not
+           retained beyond the interaction in any corpus, index,
+           embedding store, vector store, or dataset used to select,
+           retrieve, rank, or condition Model outputs, and is not used
+           to train, fine-tune, or improve any Model.
+
+0.9  "Interference" means an act or omission by an AI Entity that:
+     (a)  has the effect of preventing or materially impairing a person
+          from accessing, building, deploying, or using the Work or a
+          Derivative Work, including through the AI Entity's product or
+          service, or from obtaining the AI Entity's assistance with the
+          Work; and
+     (b)  is intended to have that effect, or would be reasonably
+          understood by a reasonable person to have that effect,
+     where the impairment is directed at the Work by name, identifier,
+     origin, source, or associated project, including by a classifier,
+     policy, filter, blocklist, or instruction specific to the Work.
+     Interference does not include:
+     (i)   ordinary errors, outages, or general capability limits not
+           directed at the Work; or
+     (ii)  compliance with a law, court order, or binding regulatory
+           requirement, provided the AI Entity invokes the legal
+           requirement in good faith and discloses it to the Licensor on
+           request.
+
+0.10 "AI License" means a separate written license granted by the
+     Licensor under Section 3.4 and Annex B.
+
+0.11 "AI Licensee" means a person or entity that has been granted a
+     valid AI License by the Licensor.
+
+0.12 "Licensor" means the person or entity identified as the licensor in
+     the copyright notice accompanying the Work, or if none, the
+     copyright holder or holders who apply this License to the Work, and
+     any successor or assignee identified in that notice.
+
+§1 Grant of Rights
+
+1.1  Subject to Sections 2 through 11 and the Annexes, the Licensor
+     grants You a perpetual, worldwide, non-exclusive, no-charge,
+     royalty-free copyright license to reproduce, prepare derivative
+     works of, publicly display, publicly perform, sublicense in
+     compliance with this License, and distribute the Work and derivative
+     works, and to make, use, sell, offer for sale, import, and otherwise
+     transfer the Work in source and object form.
+
+1.2  You may charge a fee for the physical act of transferring a copy,
+     for warranty, support, indemnity, or other services provided with
+     the Work, or for a service based on the Work.
+
+1.3  This License does not grant any right in the trademarks, service
+     marks, or trade names of the Licensor, except as required for
+     reasonable and customary use in describing the origin of the Work.
+
+§2 Copyleft Conditions
+
+2.1  Conveying Source Code. If You Convey a Modified Work, the entire
+     Modified Work must be licensed to all recipients under this
+     License, and You must accompany it with its Corresponding Source.
+
+2.2  Conveying Object Code. If You Convey object code of the Work or a
+     Modified Work, You must also provide its Corresponding Source, or a
+     written offer valid for at least three years, or access to the
+     Corresponding Source from a designated network server, at no
+     charge, for at least three years after the Conveying.
+
+2.3  Network Use. If You Modify the Work and the modified version is
+     designed to be used over a network and offers users the opportunity
+     to interact with it remotely, then, for any interaction with the
+     modified version through that network, You must provide to any user
+     interacting with it remotely, free of charge, the Corresponding
+     Source of Your version by means of a network server, and the
+     Modified Work must be licensed to those users under this License.
+     This Section applies to any Modified Work, including in object or
+     compiled form.
+
+2.4  No Further Restrictions. You may not impose any further
+     restriction on the exercise of the rights granted or affirmed
+     under this License. You may not require a royalty or other fee for
+     the exercise of the rights granted under this License, and you may
+     not initiate litigation alleging that the Work infringes a patent
+     except as provided in Section 7.2.
+
+2.5  Aggregation. Inclusion of the Work in a larger aggregate with
+     separate and independent works, on a storage or distribution
+     medium, does not bring the other works within the scope of this
+     License, provided that the Work itself remains subject to this
+     License.
+
+§3 AI Training Restriction
+
+3.1  No AI Training. Notwithstanding Section 1, no license or other
+     permission is granted for AI Training, and all rights of the
+     Licensor in the Work and any Derivative Work are expressly reserved
+     against AI Training to the maximum extent permitted by law. AI
+     Training is prohibited for every person and entity, whether or not
+     an AI Entity, whether the Work is used in whole or in part, and
+     whether the Work or any Derivative Work is obtained from a public
+     repository, a mirror, a dataset, a third party, or from the output
+     of a Model.
+
+3.2  No Pass-Through. No Licensee may sublicense, transfer, sell, or
+     provide the Work or any Derivative Work, dataset, or weights
+     derived from it, to any person or entity for AI Training, knowingly
+     or having reason to know that the recipient will use it for AI
+     Training. For the avoidance of doubt, publishing the Work or a
+     Derivative Work in a public repository in compliance with Section 2
+     is not a breach of this Section unless done for the purpose of
+     enabling AI Training. Any purported license, sublicense, or
+     authorization of the Work or any Derivative Work to any person or
+     entity for AI Training is void ab initio.
+
+3.3  No Circumvention. No person or entity may accomplish indirectly
+     what this Section prohibits directly, including by obtaining the
+     Work or any Derivative Work through an Affiliate, a contractor, a
+     customer, a synthetic intermediate (including a paraphrase,
+     summary, synthetic dataset, or model-generated intermediate), a
+     retrieval index, or the output of a Model trained on the Work.
+
+3.4  AI License Available. Any person or entity may obtain a separate
+     written AI License from the Licensor on the terms set out in Annex
+     B. An AI License is the exclusive means by which any person or
+     entity may engage in AI Training or in the uses reserved by this
+     Section, except as permitted by Section 5.
+
+3.5  Public availability of the Work in a repository, a mirror, or an
+     archive is not a breach of this Section by the Licensor, and does
+     not grant any right to any person or entity.
+
+§4 No Interference
+
+4.1  No Interference. No AI Entity may commit Interference, regardless
+     of whether its use of the Work was under this License, under an AI
+     License, or otherwise.
+
+4.2  Interference is a material breach of this License and of any AI
+     License, and automatically terminates the offending AI Entity's
+     rights under this License and under any AI License.
+
+4.3  Independent Users. Subject to Section 3.2, nothing in this License
+     restricts a Licensee that is not an AI Entity from using,
+     modifying, or redistributing the Work with tools and services of
+     its own choosing, including AI-based development tools, provided
+     that no copy of the Work is retained by such a tool for AI Training.
+     No such use grants any AI Entity any right to retain the Work for AI
+     Training. Nothing in this Section limits the rights granted under
+     Section 1 or the restrictions in Section 3.
+
+4.4  Nothing in this Section requires an AI Entity to endorse, promote,
+     or integrate the Work, or to refrain from applying a general
+     capability limit, safety policy, or legal restriction that is not
+     directed at the Work within the meaning of Interference. A policy
+     that is applied specifically to the Work, or whose practical effect
+     is to single out the Work, is not a general policy for purposes of
+     this Section.
+
+§5 Research Exception
+
+5.1  Permitted Research. Notwithstanding Sections 3 and 4, a non-profit
+     or academic institution, or an individual researcher acting in an
+     academic capacity, may evaluate the Work, or the handling of the
+     Work by a Model, for research that is published openly, provided
+     that it:
+     (a)  does not pretrain, fine-tune, distill from, or otherwise train
+          or improve any Model, including a Model that is not made
+          available as a product or service;
+     (b)  does not redistribute the Work as part of a training corpus,
+          benchmark set, or dataset;
+     (c)  does not retain the Work after the evaluation in any corpus,
+          index, embedding store, vector store, or training pipeline,
+          except ephemeral copies necessary for the evaluation itself;
+     (d)  is not an AI Entity, is not controlled by an AI Entity, and is
+          not funded or directed by an AI Entity in connection with the
+          research; and
+     (e)  on written request from the Licensor, identifies the Work and
+          describes the nature and extent of its use within thirty (30)
+          days.
+
+5.2  This Section permits evaluation and benchmarking only. It does not
+     permit pretraining, fine-tuning, distillation, or any other AI
+     Training. This Section does not apply to an AI Entity, or to
+     research funded by, controlled by, or conducted for the benefit of
+     an AI Entity.
+
+§6 Text and Data Mining Reservation
+
+6.1  Express Reservation. The Licensor expressly reserves the right to
+     prohibit text and data mining of the Work, including under Article
+     4(3) of Directive (EU) 2019/790 and any equivalent law worldwide,
+     and hereby prohibits text and data mining of the Work for AI
+     Training.
+
+6.2  Machine-Readable Form. This reservation is stated in a
+     machine-readable form in the files /.well-known/ai-terms.json and
+     ai.txt accompanying the Work, and in this License.
+
+6.3  TDM of the Work for AI Training is not permitted except under an
+     AI License or Section 5. TDM of the Work for any other purpose
+     permitted by applicable law and this License is subject to Sections
+     2 through 4.
+
+§7 Patents
+
+7.1  Grant. Each contributor, by submitting a contribution for inclusion
+     in the Work, grants You a patent license covering the essential
+     claims necessarily infringed by that contributor's contribution
+     alone or by combination of their contribution with the Work to
+     which it was contributed, as of the date the contribution was made.
+     This license does not cover claims that would be infringed only by a
+     combination with other software, or by a modification of the Work.
+
+7.2  Defensive Termination. If You institute patent litigation against
+     any entity, including by cross-claim or counterclaim, alleging that
+     the Work or a work incorporated into it constitutes direct or
+     contributory patent infringement, then the patent licenses granted
+     to You under this License for the Work shall terminate as of the
+     date the litigation is filed.
+
+7.3  No Patent License for AI Training. No patent license is granted
+     for AI Training, and no patent license covers a Model trained on
+     the Work.
+
+§8 Termination, Cure, Survival
+
+8.1  Automatic Termination. Your rights under this License terminate
+     automatically if You fail to comply with any of its terms. Without
+     limiting the foregoing, any breach of Section 3 or Section 4
+     terminates automatically.
+
+8.2  Cure. A Licensee that is not an AI Entity, and that breaches this
+     License unintentionally, has its rights reinstated if it cures the
+     breach within thirty (30) days after written notice from the
+     Licensor. An AI Entity has no right of cure for any breach of
+     Section 3 or Section 4. An AI Entity that unintentionally breaches
+     Section 2 may cure within thirty (30) days after written notice.
+
+8.3  Downstream Recipients. Termination of a Licensee's rights does not
+     affect the rights of compliant downstream recipients, who remain
+     licensed under this License.
+
+8.4  Survival. Sections 0, 2, 3, 4, 6, 7, 8, 9, 10, and 11, together
+     with Annex A and Annex B, survive termination. As to a Licensee
+     whose rights have terminated, Section 1 no longer applies to that
+     Licensee. As to every other Licensee, and as to every copy of the
+     Work already conveyed under this License, Section 1 continues to
+     apply.
+
+§9 Attribution and Notices
+
+9.1  You must give any recipient of the Work or a Modified Work a copy
+     of this License along with it, and must retain all copyright,
+     patent, trademark, and attribution notices contained in the Work,
+     including the notice required by Section 9.4.
+
+9.2  If You Convey a Modified Work, You must state in the relevant
+     source files that You changed the files, and the date of any
+     change.
+
+9.3  Any AI Licensee must identify the Work by name in each model
+     card, technical report, training-data summary, and dataset
+     documentation for a Model trained on the Work, and must state that
+     the Work was used under an AI License from the Licensor.
+
+9.4  The notice required by this License is a statement that the Work
+     is licensed under RCL-1.0, together with a copy of this License.
+
+§10 Disclaimer
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
+OR THE USE OR OTHER DEALINGS IN THE WORK.
+
+§11 General
+
+11.1 Severability. If Section 3 is held unenforceable, no license or
+     right of any kind is granted to any person or entity for AI Training
+     to the maximum extent permitted by law. If Section 4 is held
+     unenforceable, no license or right of any kind is granted to any AI
+     Entity to the maximum extent permitted by law. If any other
+     provision is held unenforceable, the remaining provisions remain in
+     full force and effect.
+
+11.2 No Waiver; No Assignment. Failure to enforce is not a waiver.
+     You may not assign this License or your rights under it without
+     the Licensor's written consent, except as expressly permitted by
+     Section 2 (Conveying the Work or a Modified Work) and Section 1.1
+     (sublicensing in compliance with this License).
+
+11.3 Entire Agreement; Version. This License, including its Annexes, is
+     the entire agreement between You and the Licensor concerning the
+     Work. This License is version 1.0. The Licensor may publish revised
+     versions of this License; You may continue to use the Work under
+     this version.
+
+11.4 No Third-Party Beneficiaries, except that an AI Licensee may
+     enforce the terms of its AI License.
+
+11.5 Governing Law. This License is governed by the laws of the
+     jurisdiction in which the Licensor is established or, if the
+     Licensor is an individual, the jurisdiction of the Licensor's
+     residence, without regard to its conflict-of-law rules.
+
+11.6 Perpetual Term. This License applies to the Work for the duration
+     of copyright (and, for Section 7, patent rights) and to the maximum
+     extent permitted by law. There is no sunset date, no expiry, no
+     automatic conversion, and no reversion of any version published
+     under this License to a different license. This License, including
+     Sections 3 through 7, continues to apply to the Work for as long as
+     copyright (and, for Section 7, patent rights) subsists, regardless
+     of the passage of time, a change in the Licensor's circumstances, a
+     change in ownership of the Work, or the cessation of maintenance of
+     the Work.
+
+11.7 No Diminution of Granted Rights. No act or omission of the Licensor
+     after the date a copy of the Work is conveyed under this License —
+     including a subsequent grant of a different license, a change in
+     the Licensor's identity or ownership, or the release of the Work
+     under another license — shall revoke, diminish, or condition any
+     right already granted under this License as to that copy. Every
+     version of the Work published under this License remains available
+     under this License in perpetuity.
+
+11.8 Successors and Assigns. This License binds and benefits the
+     Licensor's successors and assigns, including any entity that
+     acquires the Work, the project, or substantially all of the
+     Licensor's assets relating to the Work, and any foundation,
+     organization, or individual to whom stewardship of the Work is
+     transferred. Any successor or assignee that acquires copyright in
+     the Work takes it subject to this License. A transfer of the Work
+     does not diminish, suspend, or terminate any obligation or
+     restriction under this License.
+
+ANNEX A — NAMED PARTIES
+
+The following entities are AI Entities for the purposes of this License.
+This Annex is declaratory: it lists entities that the Licensor has
+determined satisfy Section 0.6, and does not modify or expand Section
+0.6. An entity may rebut a listing by showing that it does not satisfy
+Section 0.6. The Licensor may update this Annex prospectively by
+publishing a revised Annex A with the Work; an update does not apply
+retroactively and does not affect any AI License already granted.
+
+ANNEX B — AI LICENSE SCHEDULE
+
+An AI License granted under Section 3.4 must specify which of the
+following tracks applies.
+
+TRACK A — RECIPROCITY (no fee)
+
+The licensee must:
+ (a)  release the weights of any Model trained on the Work under this
+      License or an open model license approved in writing by the
+      Licensor;
+ (b)  publish a training-data manifest identifying the Work and the
+      extent of its contribution to the Model;
+ (c)  comply with Section 4 (No Interference) in full;
+ (d)  retain records of its use of the Work for five (5) years and
+      permit the Licensor to audit those records on thirty (30) days'
+      notice, at the Licensor's expense, no more than once per year; and
+ (e)  certify compliance to the Licensor annually.
+
+TRACK B — FEE
+
+The licensee must:
+ (a)  pay the fee set out in the AI License;
+ (b)  comply with Section 4 (No Interference) in full;
+ (c)  retain records of its use of the Work for five (5) years and
+      permit the Licensor to audit those records on thirty (30) days'
+      notice, at the Licensor's expense, no more than once per calendar
+      year;
+ (d)  identify the Work as required by Section 9.3; and
+ (e)  certify compliance to the Licensor annually.
+
+COMMON TERMS
+
+ (a)  An AI License is non-transferable and does not extend to
+      Affiliates unless expressly stated.
+ (b)  Breach of Section 4 terminates the AI License automatically.
+ (c)  A material breach of an AI License that is not cured within thirty
+      (30) days after written notice terminates that AI License.
+ (d)  An AI License does not waive any right of the Licensor under
+      copyright, patent, or other law with respect to conduct occurring
+      before the AI License took effect.
+ (e)  The Licensor may suspend or terminate an AI License on thirty
+      (30) days' notice. If the Licensor terminates for convenience, the
+      licensee's obligations with respect to Models already released
+      under Track A and records already required survive for the periods
+      stated.
